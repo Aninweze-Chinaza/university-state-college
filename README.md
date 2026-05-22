@@ -1,6 +1,7 @@
 # University State College Website
 
 A responsive, multi-page university web platform built using semantic HTML5, custom CSS3 properties, Bootstrap 5 components, and vanilla JavaScript.
+![University State College Live Preview](images/screenshot.png)
 
 ---
 
