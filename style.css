@@ -1,0 +1,188 @@
+/*  NAVIGATION BAR */
+.custom-navbar {
+  background-color: white;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.navbar-brand img {
+  width: 70px;
+  height: auto;
+}
+
+.navbar-nav .nav-link {
+  font-size: 12px;
+  color: #2046b9;
+  font-weight: bold;
+  margin: 0 8px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #2f2cec;
+}
+
+/*  HERO & CAROUSEL */
+.c-carousel {
+  height: 480px;
+  position: relative;
+}
+
+.custom-img {
+  height: 100%;
+  width: 100%; 
+  object-fit: cover;
+}
+
+.hero-title {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+  line-height: 1.1;
+}
+
+/*  PROMOTIONAL & LABEL BANNERS */
+.apply-section {
+  background-color: #121F41;
+}
+
+.about-section {
+  background-color: #d3a14b;
+}
+
+.apply-btn, 
+.about-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.apply-btn:hover, 
+.about-btn:hover {
+  color: #d1d1d1;
+}
+
+/* INFO, STATS & ACADEMIC BLOCKS */
+
+.info-box {
+  min-height: 180px; 
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-box1 {
+  background-color: #D3A14B;
+  color: #ffffff;
+}
+
+.info-box2 {
+  background-color: #D2D1CE;
+  color: #121F41;
+}
+
+.info-box3 {
+  background-color: #121F41;
+  color: white;
+}
+
+.description {
+  max-width: 500px;
+}
+
+.achivement-box {
+  background-color: white;
+  color: #121F41;
+}
+
+.achivement-box:hover {
+  border: 1px dashed #1e40ff;
+}
+
+/*  UPCOMING EVENTS */
+.events {
+  background-color: white;
+  color: #121F41;
+}
+
+.c-btn {
+  background-color: #121F41;
+  color: white;
+  border: none;
+}
+
+.c-btn:hover {
+  background-color: #1d2d5c;
+  color: #d1d1d1;
+}
+
+/*  FORMS & USER INPUT */
+form {
+  max-width: 600px;
+}
+
+.form-control {
+  border: 1px solid #121F41;
+}
+
+.form-control:focus {
+  border-color: #121F41;
+  box-shadow: none;
+}
+
+.custom-textarea {
+  height: 220px;
+  resize: none;
+}
+
+.custom-submit {
+  background-color: #121F41;
+  color: white;
+}
+
+.custom-submit:hover {
+  background-color: #1e40ff;
+  color: white;
+}
+
+/*  IMAGES, MAPS & OVERVIEWS */
+.map-img {
+  width: 80%;
+}
+
+.map-image {
+  max-width: 450px;
+  width: 100%;
+}
+
+.c-text {
+  color: #121F41;
+}
+
+.c-overview {
+  background-color: #121F41;
+}
+
+.c-overview:hover {
+  border-top: 3px solid #7c3aed;
+}
+
+.office-box {
+  color: white;
+}
+
+.office-box h6 {
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.office-box p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.office-box:hover {
+  border: 1px dashed #7c3aed;
+}
